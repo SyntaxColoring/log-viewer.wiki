@@ -4,8 +4,12 @@ https://github.com/cmu-sei/BigGrep
 
 https://www.postgresql.org/docs/current/pgtrgm.html#PGTRGM-INDEX
 
+https://github.com/bvaughn/js-search
+
 https://www.npmjs.com/package/trigram-search
 (but [this looks suspicious](https://github.com/unit137/trigram-search/blob/36f626686a72b98c8ff89cc863cc2358c22017a7/src/lib/Trigram.ts#L35))
+
+https://www.cockroachlabs.com/docs/stable/trigram-indexes
 
 https://www.cockroachlabs.com/blog/use-cases-trigram-indexes/ briefly discusses shortcomings with precision
 
@@ -26,3 +30,5 @@ https://www.cockroachlabs.com/docs/stable/trigram-indexes
 https://en.wikipedia.org/wiki/Compressed_suffix_array
 
 https://github.com/bvaughn/js-search
+
+https://en.wikipedia.org/wiki/Compressed_suffix_array
