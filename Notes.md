@@ -37,7 +37,9 @@ Simplify list virtualization by precomputing each message's line count? Then eac
 - Render datetimes as datetimes (in the local timezone?)
 - Searching
     - Linear scan?
-
+    - https://www.cockroachlabs.com/docs/stable/trigram-indexes
+    - https://en.wikipedia.org/wiki/Compressed_suffix_array
+    - https://github.com/bvaughn/js-search
     - https://github.blog/2023-02-06-the-technology-behind-githubs-new-code-search/
 
 - Show full log details in sidebar
