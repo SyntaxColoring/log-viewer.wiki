@@ -1,0 +1,22 @@
+https://swtch.com/~rsc/regexp/regexp4.html
+
+https://github.com/cmu-sei/BigGrep
+
+https://www.postgresql.org/docs/current/pgtrgm.html#PGTRGM-INDEX
+
+https://www.npmjs.com/package/trigram-search
+(but [this looks suspicious](https://github.com/unit137/trigram-search/blob/36f626686a72b98c8ff89cc863cc2358c22017a7/src/lib/Trigram.ts#L35))
+
+https://www.cockroachlabs.com/blog/use-cases-trigram-indexes/ briefly discusses shortcomings with precision
+
+https://alexklibisz.com/2022/02/18/optimizing-postgres-trigram-search GiN and GiST indices?
+
+https://pypi.org/project/setix/
+
+https://en.wikipedia.org/wiki/MinHash
+
+https://en.wikipedia.org/wiki/K-way_merge_algorithm
+
+https://github.blog/2023-02-06-the-technology-behind-githubs-new-code-search/
+
+https://github.blog/2021-12-15-a-brief-history-of-code-search-at-github/
