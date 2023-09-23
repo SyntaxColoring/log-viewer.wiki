@@ -20,3 +20,9 @@ https://en.wikipedia.org/wiki/K-way_merge_algorithm
 https://github.blog/2023-02-06-the-technology-behind-githubs-new-code-search/
 
 https://github.blog/2021-12-15-a-brief-history-of-code-search-at-github/
+
+https://www.cockroachlabs.com/docs/stable/trigram-indexes
+
+https://en.wikipedia.org/wiki/Compressed_suffix_array
+
+https://github.com/bvaughn/js-search
