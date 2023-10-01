@@ -36,3 +36,5 @@ https://en.wikipedia.org/wiki/Compressed_suffix_array
 https://news.ycombinator.com/item?id=28237556 and https://about.sourcegraph.com/blog/zoekt-memory-optimizations-for-sourcegraph-cloud
 
 https://www.sciencedirect.com/science/article/abs/pii/S0020025513003472
+
+https://www.researchgate.net/profile/Derrick-Coetzee/publication/221615072_Tinylex_Static_n-gram_index_pruning_with_perfect_recall/links/0912f50637b4b56d5c000000/Tinylex-Static-n-gram-index-pruning-with-perfect-recall.pdf
