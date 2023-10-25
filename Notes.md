@@ -67,3 +67,25 @@ Simplify list virtualization by precomputing each message's line count? Then eac
 
 - Bug: If you change to a second file, the reference to the first one gets yanked and a bunch of components error out because they try to re-render but they can't access it anymore. I guess.
 
+
+# Concurrency notes
+
+Questions like "what services are there" can and should be kept in main thread memory and answered basically instantly.
+
+
+- Building the index takes a long while. It should be truly cancellable and it should not block the event loop.
+  - Manually yield to event loop?
+    - Feels hacky
+    - Overhead of a few percent because of 4ms minimum delay.
+    - Will feel stuttery on especially large records, if we go too long between yields.
+  - Offload to WebWorker?
+    - Send index back to main thread by copy?
+      - Copy MAY add significant overhead. Need to test.
+      - Copy MAY block the main thread. Need to test.
+    - Transfer index back to main thread?
+      - Need to represent index as ArrayBuffer or similar. Not necessarily trivial or fun--may require doing our own memory management for resizing arrays, etc. May involve overhead just as bad as copying the full index across the worker boundary.
+    - Keep index in original worker?
+      - Can only serve one query at a time
+      - Can't cancel queries
+- Querying the index to do a full text search takes a few seconds. It should *ideally* be cancellable, and it should not block the event loop.
+- The index can be several GB big.
