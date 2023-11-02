@@ -1,3 +1,5 @@
+# Full text search
+
 https://swtch.com/~rsc/regexp/regexp4.html
 
 https://github.com/cmu-sei/BigGrep
@@ -38,3 +40,8 @@ https://news.ycombinator.com/item?id=28237556 and https://about.sourcegraph.com/
 https://www.sciencedirect.com/science/article/abs/pii/S0020025513003472
 
 https://www.researchgate.net/profile/Derrick-Coetzee/publication/221615072_Tinylex_Static_n-gram_index_pruning_with_perfect_recall/links/0912f50637b4b56d5c000000/Tinylex-Static-n-gram-index-pruning-with-perfect-recall.pdf
+
+# Memory management
+
+[Optimal Resizable Arrays, Tarjan and Zwick](https://epubs.siam.org/doi/pdf/10.1137/1.9781611977585.ch27)
+[Resizable Arrays in Optimal Time and Space, Brodnik et. al.](https://www.diva-portal.org/smash/get/diva2:1000012/FULLTEXT01.pdf)
