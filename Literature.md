@@ -44,4 +44,5 @@ https://www.researchgate.net/profile/Derrick-Coetzee/publication/221615072_Tinyl
 # Memory management
 
 [Optimal Resizable Arrays, Tarjan and Zwick](https://epubs.siam.org/doi/pdf/10.1137/1.9781611977585.ch27)
+
 [Resizable Arrays in Optimal Time and Space, Brodnik et. al.](https://www.diva-portal.org/smash/get/diva2:1000012/FULLTEXT01.pdf)
