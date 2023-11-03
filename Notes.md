@@ -89,3 +89,8 @@ Questions like "what services are there" can and should be kept in main thread m
       - Can't cancel queries
 - Querying the index to do a full text search takes a few seconds. It should *ideally* be cancellable, and it should not block the event loop.
 - The index can be several GB big.
+
+
+# Table layout crap
+
+https://adamlynch.com/flexible-data-tables-with-css-grid/
