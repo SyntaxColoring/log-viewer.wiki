@@ -32,41 +32,11 @@ Simplify list virtualization by precomputing each message's line count? Then eac
 
 # Rough priorities
 
-- Fix to maximum line length
-
-- Render datetimes as datetimes (in the local timezone?)
-- Searching
-    - Linear scan?
-
-- Show full log details in sidebar
-
-- Filtering, e.g. by message or date
-
-- Native format imports
-- Better validation
-
-- Linting
-
-- Column reordering (drag and drop)
-- Customize extra and hidden columns
-
 - Re-exporting
 
 - Reboot markers
 
-- "X hours ago" tooltips on dates
-- Adjustable timezones
-
 - Fix horizontal scrolling somehow
-    - Scrollbar too dynamic as virtualized cells go in and out of view
-        - Expand window?
-        - Precompute max scroll size?
-    - Very long horizontal scrolling may not be what people actually want, e.g. for log lines that are long English text
-        - Global text wrap toggle?
-            - How do we calculate the element heights then? Implement a reflow algorithm in JS?
-
-- Bug: If you change to a second file, the reference to the first one gets yanked and a bunch of components error out because they try to re-render but they can't access it anymore. I guess.
-
 
 # Concurrency notes
 
