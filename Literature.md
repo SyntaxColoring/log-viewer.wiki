@@ -33,8 +33,6 @@ https://en.wikipedia.org/wiki/Compressed_suffix_array
 
 https://github.com/bvaughn/js-search
 
-https://en.wikipedia.org/wiki/Compressed_suffix_array
-
 https://news.ycombinator.com/item?id=28237556 and https://about.sourcegraph.com/blog/zoekt-memory-optimizations-for-sourcegraph-cloud
 
 https://www.sciencedirect.com/science/article/abs/pii/S0020025513003472
