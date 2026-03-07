@@ -1,10 +1,15 @@
 # Probable access patterns
 
 Sort by most-recent or least-recent
+
 Filter by syslog ID or unit
+
 Filter by date ("hide all before this log" etc.)
+
 Filter by severity
+
 Search message text (basic or regex)
+
 Search all fields by text (basic or regex)
 
 
