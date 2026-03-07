@@ -1,4 +1,6 @@
-* EC2 instance serving as a lightly-loaded IRC bouncer: 636638 log entries over 430 days ~= 1500 entries per day
+* EC2 instance serving as a lightly-loaded IRC bouncer
+  * 636638 log entries over 430 days ~= 1500 entries per day
+  * 850 MB JSON, 700 MB native
 
 # Export format comparison
 
