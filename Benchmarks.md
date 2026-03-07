@@ -1,3 +1,6 @@
+* EC2 instance serving as a lightly-loaded IRC bouncer: 636638 log entries over 430 days ~= 1500 entries per day
+
+# Export format comparison
 
 | Format | File size | Time to save log on host device | Download time over Wi-Fi |
 | ------ | --------- | ------------------------------- | ------------------------ |
